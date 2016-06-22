@@ -2,7 +2,7 @@
 
 ```html
 <p>...<a epub:type="noteref" href="#footnote1">...</a>...</p>
-<aside id="footnote1" epub:type="footnote">
+<aside id="footnote1" epub:type="footnote1">
   <p>...</p>
 </aside>
 ```
